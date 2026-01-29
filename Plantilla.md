@@ -2,7 +2,7 @@
 - **Lugar**: Laboratorio L15 EII
 ## Participantes
  - [Claudia Rodríguez Fuertes] (UO288406)
- - [] ()
+ - [José Martínez de Zuvillaga] (UO294061)
  - [] ()
  - [] ()
 ___
