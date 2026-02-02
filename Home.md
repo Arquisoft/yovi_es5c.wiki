@@ -5,3 +5,4 @@ Welcome to the yovi_es5c wiki!
 - [Plantilla](https://github.com/Arquisoft/yovi_es5c/wiki/Plantilla)
 
 # ADR´S
+- [Plantilla](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-00-%E2%80%90-Plantilla-de-registro-de-decisiones-arquitectonicas)
