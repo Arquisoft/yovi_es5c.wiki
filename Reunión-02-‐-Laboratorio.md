@@ -12,14 +12,13 @@ ___
 - Reparto de la documentación entre todos los miembros del equipo. Reflejado en issues.
 - Dos personas revisarán la documentación completa.
 - MongoDB como base de datos para el proyecto. [ADR-01](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-01-%E2%80%90-Base-de-Datos)
+- Mermaid para creación de diagramas en la documentación
+- Trunk Based Development para el flujo de trabajo en Github [ADR-02] Crear
 
 ___
 
 ## Acuerdos
 ### Todos los miembros:
-- *.....* 
-- *.....*
+- *Continuar explorando el proyecto* 
+- *Primeros 7 puntos de la documentación terminados*
 
-### Persona x:
-- *....* 
-- *....*
