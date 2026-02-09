@@ -7,4 +7,5 @@ Welcome to the yovi_es5c wiki!
 
 # ADR´S
 - [ADR 01 -  Base de datos](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-01-%E2%80%90-Base-de-Datos)
+- [ADR 02 - Flujo de trabajo en GitHub](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-02-%E2%80%90-Flujo-de-trabajo-en-GitHub)
 - [Plantilla](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-00-%E2%80%90-Plantilla-de-registro-de-decisiones-arquitectonicas)
