@@ -13,12 +13,12 @@ ___
 - Dos personas revisarán la documentación completa.
 - MongoDB como base de datos para el proyecto. [ADR-01](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-01-%E2%80%90-Base-de-Datos)
 - Mermaid para creación de diagramas en la documentación
-- Trunk Based Development para el flujo de trabajo en Github [ADR-02] Crear
+- Trunk Based Development (???) para el flujo de trabajo en Github [ADR-02](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-02-%E2%80%90-Flujo-de-trabajo-en-GitHub)
 
 ___
 
 ## Acuerdos
 ### Todos los miembros:
-- *Continuar explorando el proyecto* 
-- *Primeros 7 puntos de la documentación terminados*
+- *Continuar explorando el proyecto: Restricciones, Rust, Frameworks...* 
+- *Primeros 7 puntos de la documentación terminados para la próxima sesión*
 
