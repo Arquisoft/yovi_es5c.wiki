@@ -1,3 +1,7 @@
+## Estado
+
+Aceptado
+
 ## Contexto
 
 El juego de YOVI accesible por los usuarios vía web debe contar con un historial donde se puedan ver reflejadas las partidas de los mismos.
