@@ -1,3 +1,7 @@
+## Estado
+
+(Propuesto, aceptado, reemplazado)
+
 ## Contexto
 
 (¿Qué nos obliga a tomar esta decisión?)
