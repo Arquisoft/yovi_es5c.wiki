@@ -1,4 +1,4 @@
-- **Fecha**: 19/02/2026 - 10:40
+- **Fecha**: 12/02/2026
 - **Lugar**: Laboratorio L15 EII
 ## Participantes
  - [Claudia Rodríguez Fuertes] (UO288406)
@@ -8,28 +8,9 @@
  - [Daniel González Pérez] (UO288047)
 ___
 
-## Decisiones tomadas
-- *Corregir la documentación*
-- *Realizar para la semana que viene login, register, nav, footer. Integrar Mongo*
-- *Página de inicio -front*
-___
-
 ## Acuerdos
 ### Todos los miembros:
-- *Corrección su punto de la documentación* 
-- *Realizar una reunión el sábado por la mañana*
-
-### Miguel:
-- *Realizar el registro -front* 
-
-### Claudia:
-- *Realizar el registro -back*
-
-### Mario:
-- *Nav, footer con logout front y back*
-
-### Daniel:
-- *Login -back*
-
-### José:
-- *Login -front*
+- *Revisar, entender y terminar la documentación* 
+- *Desplegar la documentación* 
+- *Empezar a tocar el código del proyecto* 
+- *Redesplegar la aplicación*
