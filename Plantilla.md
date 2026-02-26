@@ -8,6 +8,13 @@
  - [Daniel González Pérez] (UO288047)
 ___
 
+## Revisión
+| Miembro | Tarea | Realizado |
+| :--- | :--- | :--- |
+| m1 | t1 | *SI/NO* |
+| m2 | t1 | *SI/NO*
+___
+
 ## Decisiones tomadas
 - *Decisión 1*
 - *....*
