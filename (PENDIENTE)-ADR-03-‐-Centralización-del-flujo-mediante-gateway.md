@@ -1,14 +1,12 @@
 ## Estado
 
-Propuesto
+Aceptado
 
 ## Contexto
-
-(¿Qué nos obliga a tomar esta decisión?)
+El esqueleto proporcionado 
 
 ## Decisión
-
-(Decisión tomada y su correspondiente justificación)
+Implementamos un API gateway para centralizar todos los enpoints de la aplicación 
 
 ## Consecuencias
 
