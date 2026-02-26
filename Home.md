@@ -6,6 +6,7 @@ Aquí se pueden encontrar las actas de las reuniones celebradas y las decisiones
 - [Reunión 03 - Laboratorio](https://github.com/Arquisoft/yovi_es5c/wiki/Reuni%C3%B3n-03-%E2%80%90-Laboratorio)
 - [Reunión 04 - Laboratorio](https://github.com/Arquisoft/yovi_es5c/wiki/Reuni%C3%B3n-04-%E2%80%90-Laboratorio)
 - [Reunión 05 - Remoto](https://github.com/Arquisoft/yovi_es5c/wiki/Reuni%C3%B3n-05-%E2%80%90-Remoto)
+- [Reunión 06 - Laboratorio](https://github.com/Arquisoft/yovi_es5c/wiki/Reuni%C3%B3n-06-%E2%80%90-Laboratorio)
 - [Plantilla](https://github.com/Arquisoft/yovi_es5c/wiki/Plantilla)
 
 # ADR´S
