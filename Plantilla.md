@@ -1,4 +1,4 @@
-- **Fecha**: 31/01/2025 - 10:30
+- **Fecha**: 31/01/2026 - 10:30
 - **Lugar**: Laboratorio L15 EII
 ## Participantes
  - [Claudia Rodríguez Fuertes] (UO288406)
