@@ -19,20 +19,17 @@ ___
 ___
 
 ## Acuerdos
-### Todos los miembros:
-- * *
-
 ### José:
-- * * 
+- *Front del tablero, cambiar tamaño de este* 
 
 ### Daniel:
-- * * 
+- *Arreglar bugs de seguridad y página del juego ganador/perdedor* 
 
-### Daniel y José:
-- * * 
+### Claudia:
+- *Back del historial y modificar Readme* 
 
-### Claudia y Miguel:
-- * *
+### Miguel:
+- *Front del historial y creación de estrategias*
 
 ### Mario:
-- * * 
+- *Front del perfil y tests de game Y* 
