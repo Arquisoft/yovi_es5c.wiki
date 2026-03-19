@@ -1,4 +1,4 @@
-- **Fecha**: 19/03/2026 - 10:30
+- **Fecha**: 19/03/2026 - 10:00
 - **Lugar**: Laboratorio L15 EII
 ## Participantes
  - [Claudia Rodríguez Fuertes] (UO288406)
@@ -11,8 +11,11 @@ ___
 ## Revisión
 | Miembro | Tarea | Realizado |
 | :--- | :--- | :--- |
-| m1 | t1 | *SI/NO* |
-| m2 | t1 | *SI/NO*
+| Claudia | Back del historial y modificar Readme | *SI* |
+| Jose | Front del tablero, cambiar tamaño de este | *NO* |
+| Miguel | Front del historial y creación de estrategias | *SI* |
+| Mario | Front del perfil y tests de game Y | *NO* |
+
 ___
 
 ## Decisiones tomadas
@@ -25,6 +28,23 @@ ___
 - *.....* 
 - *.....*
 
-### Persona x:
-- *....* 
-- *....*
+### Claudia:
+- *Nueva estrategia para el juego* 
+- *Dificultad de los bots* 
+
+### Mario:
+- *API Bot*
+- *Documentación openAPI*
+
+### Miguel:
+- *Nueva estrategia para el juego*
+- *Dificultad de los bots* 
+
+### José:
+- *Documentación openAPI* 
+- *Tablero de juego con tamaño variable*
+
+### Daniel:
+- *Guardar partida y mostrar partida finalizada* 
+- *Documentación openAPI*
+- *Cambiar página inicial juego*
