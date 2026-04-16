@@ -22,7 +22,6 @@ ___
 
 ### Claudia:
 - *Dispositivos móviles* 
-- ** 
 
 ### José:
 - *Deshacer movimientos* 
@@ -30,11 +29,9 @@ ___
 
 ### Miguel:
 - *Ranking*
-- ** 
 
 ### Mario:
 - *e2e GamePage*
-- **
 
 ### Daniel:
 - *Cambiar contraseña* 
