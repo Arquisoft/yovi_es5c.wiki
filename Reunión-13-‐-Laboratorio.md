@@ -20,6 +20,8 @@ ___
 
 ## Acuerdos
 
+- Grafana y prometheus
+
 ### Claudia:
 - *Dispositivos móviles* 
 
