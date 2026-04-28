@@ -1,4 +1,4 @@
-- **Fecha**: 28/04/2026 - 16:00
+- **Fecha**: 27/04/2026 - 16:00
 - **Lugar**: Remoto
 ## Participantes
  - [Claudia Rodríguez Fuertes] (UO288406)
