@@ -23,4 +23,5 @@ Aquí se pueden encontrar las actas de las reuniones celebradas y las decisiones
 - [ADR 02 - Flujo de trabajo en GitHub](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-02-%E2%80%90-Flujo-de-trabajo-en-GitHub)
 - [ADR 03 - Centralización del flujo mediante Gateway](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-03-%E2%80%90-Centralizaci%C3%B3n-del-flujo-mediante-Gateway)
 - [ADR 04 - Uso de Azure](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-04-%E2%80%90-Azure)
+- [ADR 05 - Arquitectura distribuida en subsistemas](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-05-%E2%80%90-Arquitectura-distribuida-en-subsistemas)
 - [Plantilla](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-00-%E2%80%90-Plantilla-de-registro-de-decisiones-arquitectonicas)
