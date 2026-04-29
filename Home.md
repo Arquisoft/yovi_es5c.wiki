@@ -27,6 +27,6 @@ Aquí se pueden encontrar las actas de las reuniones celebradas y las decisiones
 - [ADR 06 - Docker](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-06-%E2%80%90-Docker)
 - [ADR 07 - Documentación centralizada de la API pública en el gateway](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-07-%E2%80%90-Documentaci%C3%B3n-centralizada-de-la-API-p%C3%BAblica-en-el-gateway)
 - [ADR 08 - Uso de React con arquitectura basada en componentes](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-08-%E2%80%90-Uso-de-React-con-arquitectura-basada-en-componentes)
+- [ADR 9 - Internacionalización](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-09-%E2%80%90-Internacionalizaci%C3%B3n)
 - [ADR 10 - Autenticación basada en tokens JWT](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-10-%E2%80%90-Autenticaci%C3%B3n-basada-en-tokens-JWT)
-- [ADR 11 - Internacionalización](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-09-%E2%80%90-Internacionalizaci%C3%B3n)
 - [Plantilla](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-00-%E2%80%90-Plantilla-de-registro-de-decisiones-arquitectonicas)
