@@ -26,4 +26,5 @@ Aquí se pueden encontrar las actas de las reuniones celebradas y las decisiones
 - [ADR 05 - Arquitectura distribuida en subsistemas](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-05-%E2%80%90-Arquitectura-distribuida-en-subsistemas)
 - [ADR 06 - Docker](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-06-%E2%80%90-Docker)
 - [ADR 07 - Documentación centralizada de la API pública en el gateway](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-07-%E2%80%90-Documentaci%C3%B3n-centralizada-de-la-API-p%C3%BAblica-en-el-gateway)
+- [ADR 08 - Uso de React con arquitectura basada en componentes](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-08-%E2%80%90-Uso-de-React-con-arquitectura-basada-en-componentes)
 - [Plantilla](https://github.com/Arquisoft/yovi_es5c/wiki/ADR-00-%E2%80%90-Plantilla-de-registro-de-decisiones-arquitectonicas)
